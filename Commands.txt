@@ -1,0 +1,12 @@
+Sentencias para copiar los archivos al namenode local system files:    
+    gcloud compute scp ./movies.csv sebastian_r_07_12_02@gds-cluster-m:
+    gcloud compute scp ./ratings.csv sebastian_r_07_12_02@gds-cluster-m:
+    gcloud compute scp ./tags.csv sebastian_r_07_12_02@gds-cluster-m:
+
+Creamos el directorio en hdfs para esta asignación:
+    hdfs dfs -mkdir /user/spark/ass2
+
+Colocamos los archivos al directorio creado:
+    hdfs dfs -put movies.csv /user/spark/ass2
+    hdfs dfs -put ratings.csv /user/spark/ass2
+    hdfs dfs -put tags.csv /user/spark/ass2
